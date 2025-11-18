@@ -98,12 +98,3 @@ Este módulo em PHP é a interface administrativa para gerenciamento de dados:
 * O JavaScript front-end coleta os dados para um futuro envio assíncrono à API Node.js.
 * O servidor Node.js/Express recebe esses dados e os insere no banco de dados.
 
----
-
-##  Autor
-
-Desenvolvido por:
-
-* **[SEU NOME]**
-* **GitHub:** [Link para o seu perfil do GitHub]
-* **LinkedIn:** [Link para o seu perfil do LinkedIn]
